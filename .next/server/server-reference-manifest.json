@@ -1,0 +1,17 @@
+{
+  "node": {
+    "70708fad2fa6ee3f472dbe0ae0bf77217d993477cb": {
+      "workers": {
+        "app/page": {
+          "moduleId": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsnappfood%2Fai-text-helper%2Fapp%2Factions%2Ftransform.ts%22%2C%5B%5B%2270708fad2fa6ee3f472dbe0ae0bf77217d993477cb%22%2C%22transformText%22%5D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/page": "action-browser"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "AwfJ4Gyv+BqWNpzcqck/jVqa2i7ol3kn/upKs9KXaoQ="
+}
